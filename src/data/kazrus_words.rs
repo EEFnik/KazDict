@@ -1,0 +1,90 @@
+// Kazakh-Russian-English Data - Levels 1-6
+// Format: (Kazakh, Kazakh transcription, Russian, Russian transcription, english, english
+// ttanscription, level)
+
+pub static KAZRUS_WORDS: &[(&str, &str, &str, &str, &str, &str, u8)] = &[
+    // Level 1: Basic Pronouns and Greetings
+    ("Мен", "Men", "Я", "ya", "I", "ai", 1),
+    ("Сен", "Sen", "Ты", "ty", "You", "yu", 1),
+    ("Ол", "Ol", "Он/Она", "on/ona", "He/She", "hi/shi", 1),
+    ("Біз", "Biz", "Мы", "my", "We", "wi", 1),
+    ("Сәлем", "Salem", "Привет", "privet", "Hello", "he-lo", 1),
+    (
+        "Рақмет",
+        "Raqmet",
+        "Спасибо",
+        "spasibo",
+        "Thank you",
+        "thank yu",
+        1,
+    ),
+    ("Иә", "İä", "Да", "da", "Yes", "yes", 1),
+    ("Жоқ", "Joq", "Нет", "net", "No", "nou", 1),
+    // Level 2: Simple Nouns and Objects
+    ("Ана", "Ana", "Мама", "mama", "Mother", "ma-ther", 2),
+    ("Әке", "Äke", "Папа", "papa", "Father", "fa-ther", 2),
+    ("Су", "Su", "Вода", "voda", "Water", "wa-ter", 2),
+    ("Нан", "Nan", "Хлеб", "khleb", "Bread", "bred", 2),
+    ("Кітап", "Kitap", "Книга", "kniga", "Book", "buk", 2),
+    ("Мектеп", "Mektep", "Школа", "shkola", "School", "skul", 2),
+    ("Қала", "Qala", "Город", "gorod", "City", "si-ti", 2),
+    // Level 3: Basic Verbs (Action)
+    ("Бару", "Baru", "Идти", "idti", "Go", "gou", 3),
+    ("Келу", "Kelu", "Приходить", "prikhodit", "Come", "kam", 3),
+    (
+        "Оқу",
+        "Oqu",
+        "Читать/Учиться",
+        "chitat",
+        "Read/Study",
+        "ri-id",
+        3,
+    ),
+    ("Жазу", "Jazu", "Писать", "pisat", "Write", "rait", 3),
+    ("Көру", "Köru", "Видеть", "videt", "See", "si-i", 3),
+    ("Айту", "Aytu", "Говорить", "govorit", "Say", "sei", 3),
+    // Level 4: Descriptors and Colors
+    ("Жақсы", "Jaqsı", "Хорошо", "khorosho", "Good", "gud", 4),
+    ("Жаман", "Jaman", "Плохо", "plokho", "Bad", "bad", 4),
+    ("Үлкен", "Ülken", "Большой", "bolshoi", "Big", "big", 4),
+    ("Кіші", "Kishi", "Маленький", "malenkii", "Small", "smol", 4),
+    ("Қызыл", "Qızıl", "Красный", "krasny", "Red", "red", 4),
+    ("Көк", "Kök", "Синий", "sinii", "Blue", "blu", 4),
+    // Level 5: Time and Numbers
+    (
+        "Бүгін",
+        "Bügin",
+        "Сегодня",
+        "segodnya",
+        "Today",
+        "tu-dei",
+        5,
+    ),
+    (
+        "Ертең",
+        "Erteñ",
+        "Завтра",
+        "zavtra",
+        "Tomorrow",
+        "tu-mo-rou",
+        5,
+    ),
+    ("Қазір", "Qazir", "Сейчас", "seichas", "Now", "nau", 5),
+    ("Бір", "Bir", "Один", "odin", "One", "wan", 5),
+    ("Екі", "Eki", "Два", "dva", "Two", "tu", 5),
+    ("Үш", "Üsh", "Три", "tri", "Three", "thri", 5),
+    // Level 6: Work and Environment
+    ("Жұмыс", "Jumıs", "Работа", "rabota", "Work", "werk", 6),
+    ("Дос", "Dos", "Друг", "drug", "Friend", "frend", 6),
+    ("Уақыт", "Uaqıt", "Время", "vremya", "Time", "taim", 6),
+    (
+        "Дала",
+        "Dala",
+        "Улица/Степь",
+        "ulitsa",
+        "Outside/Field",
+        "aut-said",
+        6,
+    ),
+    ("Аспан", "Aspan", "Небо", "nebo", "Sky", "skai", 6),
+];

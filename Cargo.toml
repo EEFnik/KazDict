@@ -1,0 +1,25 @@
+[package]
+name = "KazDict"
+version = "0.1.0"
+edition = "2024"
+description = "KazDict - Command Line Kazakh and English Trainer with spaced repetition"
+authors = ["Ussunov Yerzhigit"]
+license = "GPL-3.0-only"
+
+# [[bin]]
+# name = "KazDict"
+# path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30.0"
+crossterm = "0.29.0"
+rusqlite = "0.39.0"
+chrono = "0.4.44"
+anyhow = "1.0.102"
+dirs = "6.0.0"
+rand = "0.10.1"
+unicode-width = "0.2.2"
+arboard = "3.6.1"
+open = "5.3.4"
+ureq = "3.3.0"
+scraper = "0.26.0"
